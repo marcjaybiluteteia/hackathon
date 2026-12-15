@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f6f7f8">
+    <meta name="description" content="Cadastro demonstrativo Vértice. Use somente dados fictícios.">
+    <title>Crie sua conta — Vértice</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/plans.js" defer></script>
+    <script src="js/cadastro.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="index.html" aria-label="Vértice, início">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32" fill="none">
+            <path d="M5 8.5 16 26 27 8.5h-7.3L16 14l-3.7-5.5H5Z" fill="currentColor"/>
+            <path d="m12.2 8.5 3.8 5.7 3.8-5.7" stroke="#fff" stroke-width="1.5" stroke-linecap="round"/>
+          </svg>
+        </span>
+        <span>vértice<span class="brand-period">.</span></span>
+      </a>
+      <nav class="main-nav" aria-label="Navegação principal">
+        <a class="nav-link" href="index.html#planos">← Voltar aos planos</a>
+      </nav>
+    </header>
+
+    <main class="registration-shell">
+      <div class="demo-banner" role="note">
+        <span class="demo-indicator" aria-hidden="true"></span>
+        Cadastro demonstrativo <span class="banner-divider">·</span> Use somente dados fictícios
+      </div>
+
+      <aside class="account-column registration-column" aria-label="Cadastro e acesso">
+        <div class="account-card">
+          <div class="account-topline">
+            <div>
+              <span class="account-kicker">COMECE POR AQUI</span>
+              <h1 id="account-title">Crie sua conta</h1>
+              <p class="account-subtitle" id="account-subtitle">Preencha seus dados para continuar com sua solicitação.</p>
+            </div>
+            <span class="secure-mark" aria-label="Demonstração sem conexão segura de cadastro">
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3 19 6v5c0 4.7-3 8-7 10-4-2-7-5.3-7-10V6l7-3Z" stroke="currentColor" stroke-width="1.5"/><path d="m9 12 2 2 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+          </div>
+
+          <div class="plan-summary" id="plan-summary">
+            <span class="summary-icon" aria-hidden="true">↗</span>
+            <span><small>PLANO SELECIONADO</small><strong id="summary-plan-name">Plano Futuro Tranquilo</strong></span>
+            <a class="summary-change" href="index.html#planos">Alterar</a>
+          </div>
+
+          <section id="register-panel" aria-labelledby="account-title">
+            <form id="register-form" novalidate>
+              <div class="field-grid">
+                <label class="field field-wide">
+                  <span>Nome completo <b>*</b></span>
+                  <input name="fullName" type="text" autocomplete="off" placeholder="Como podemos chamar você?" required minlength="3" maxlength="100">
+                </label>
+                <label class="field">
+                  <span>CPF <b>*</b></span>
+                  <input name="cpf" type="text" inputmode="numeric" autocomplete="off" placeholder="000.000.000-00" maxlength="14" required aria-describedby="privacy-note">
+                </label>
+                <label class="field">
+                  <span>Telefone <b>*</b></span>
+                  <input name="phone" type="tel" inputmode="tel" autocomplete="off" placeholder="(00) 00000-0000" maxlength="15" required>
+                </label>
+                <label class="field field-wide">
+                  <span>E-mail <b>*</b></span>
+                  <input name="email" type="email" autocomplete="off" placeholder="voce@email.com" required maxlength="254">
+                </label>
+                <label class="field">
+                  <span>Data de nascimento <b>*</b></span>
+                  <input name="birthDate" type="date" autocomplete="off" required>
+                </label>
+                <label class="field">
+                  <span>Nome de usuário <b>*</b></span>
+                  <input name="username" type="text" autocomplete="off" placeholder="seu.usuario" required minlength="3" maxlength="20" pattern="[A-Za-z0-9_]+">
+                </label>
+                <label class="field">
+                  <span>Senha <b>*</b></span>
+                  <span class="password-control">
+                    <input name="password" type="password" autocomplete="new-password" placeholder="Mínimo de 10 caracteres" required>
+                    <button class="password-toggle" type="button" aria-label="Mostrar senha" data-toggle-password="password">Mostrar</button>
+                  </span>
+                  <small class="field-hint">10+ caracteres, maiúscula, minúscula, número e símbolo.</small>
+                </label>
+                <label class="field">
+                  <span>Confirmar senha <b>*</b></span>
+                  <span class="password-control">
+                    <input name="confirmPassword" type="password" autocomplete="new-password" placeholder="Repita sua senha" required>
+                    <button class="password-toggle" type="button" aria-label="Mostrar confirmação de senha" data-toggle-password="confirmPassword">Mostrar</button>
+                  </span>
+                </label>
+              </div>
+
+              <p class="privacy-note" id="privacy-note">
+                <svg viewBox="0 0 18 18" fill="none" aria-hidden="true"><path d="M9 2.2 14.5 4.6v3.9c0 3.7-2.4 5.9-5.5 7.4-3.1-1.5-5.5-3.7-5.5-7.4V4.6L9 2.2Z" stroke="currentColor" stroke-width="1.2"/><path d="M9 6v3m0 2h.01" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/></svg>
+                Protótipo: use somente dados fictícios. Nada é enviado, armazenado ou verificado. Não solicitamos nome materno nesta demonstração.
+              </p>
+              <p class="form-message" id="register-message" role="status" aria-live="polite"></p>
+              <button class="button button-dark form-submit" type="submit">Cadastrar <span aria-hidden="true">→</span></button>
+              <p class="form-switch">Já possui uma conta? <button type="button" data-account-tab="login">Entrar</button></p>
+            </form>
+          </section>
+
+          <section id="login-panel" aria-labelledby="account-title" hidden>
+            <form id="login-form" novalidate>
+              <p class="login-demo-note">Acesso demonstrativo. A autenticação ainda não está conectada a um servidor.</p>
+              <div class="field-grid login-fields">
+                <label class="field field-wide">
+                  <span>E-mail ou nome de usuário <b>*</b></span>
+                  <input name="identity" type="text" autocomplete="off" placeholder="voce@email.com ou usuário" required maxlength="254">
+                </label>
+                <label class="field field-wide">
+                  <span>Senha <b>*</b></span>
+                  <span class="password-control">
+                    <input name="password" type="password" autocomplete="off" placeholder="Digite sua senha" required>
+                    <button class="password-toggle" type="button" aria-label="Mostrar senha" data-toggle-password="login-password">Mostrar</button>
+                  </span>
+                </label>
+              </div>
+              <button class="forgot-password" type="button" id="forgot-password">Esqueci minha senha</button>
+              <p class="form-message" id="login-message" role="status" aria-live="polite"></p>
+              <button class="button button-dark form-submit" type="submit">Entrar <span aria-hidden="true">→</span></button>
+              <p class="form-switch">Ainda não tem uma conta? <button type="button" data-account-tab="register">Criar conta</button></p>
+            </form>
+          </section>
+        </div>
+        <p class="account-footnote">Uma experiência de planejamento, com transparência em cada etapa.</p>
+      </aside>
+    </main>
+
+    <footer class="site-footer registration-footer">
+      <a class="footer-brand" href="index.html">vértice<span>.</span></a>
+      <p>Projeto demonstrativo. Não representa instituição financeira, oferta de crédito ou aprovação.</p>
+      <span>© <span id="current-year"></span> Vértice</span>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f6f7f8">
+    <meta name="description" content="Conheça opções demonstrativas de planejamento financeiro.">
+    <title>Vértice — planejamento financeiro</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/plans.js" defer></script>
+    <script src="js/main.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="index.html" aria-label="Vértice, início">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32" fill="none">
+            <path d="M5 8.5 16 26 27 8.5h-7.3L16 14l-3.7-5.5H5Z" fill="currentColor"/>
+            <path d="m12.2 8.5 3.8 5.7 3.8-5.7" stroke="#fff" stroke-width="1.5" stroke-linecap="round"/>
+          </svg>
+        </span>
+        <span>vértice<span class="brand-period">.</span></span>
+      </a>
+      <nav class="main-nav" aria-label="Navegação principal">
+        <a class="nav-link is-current" href="#planos">Planos</a>
+      </nav>
+    </header>
+
+    <main class="page-shell plans-page" id="planos">
+      <div class="demo-banner" role="note">
+        <span class="demo-indicator" aria-hidden="true"></span>
+        Ambiente demonstrativo <span class="banner-divider">·</span> Sem oferta financeira ou análise de crédito
+      </div>
+
+      <section class="plans-column" aria-labelledby="results-title">
+        <div class="eyebrow"><span class="eyebrow-line"></span> PLANEJE COM CLAREZA</div>
+        <h1 id="results-title">Resultados para você<span class="title-period">.</span></h1>
+        <p class="section-intro">Encontramos algumas opções de financiamento que podem combinar com seus objetivos.</p>
+
+        <div class="plan-list" id="plan-list" aria-live="polite"></div>
+
+        <div class="selection-bar">
+          <div class="selection-copy">
+            <span class="selection-label">SUA ESCOLHA</span>
+            <strong id="selected-plan-name">Plano Futuro Tranquilo</strong>
+          </div>
+          <a class="button button-dark contract-button" id="contract-button" href="cadastro.html?plano=futuro-tranquilo">
+            Quero contratar <span aria-hidden="true">→</span>
+          </a>
+        </div>
+
+        <p class="disclaimer">
+          <svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><circle cx="10" cy="10" r="7.5" stroke="currentColor" stroke-width="1.4"/><path d="M10 9v4m0-6h.01" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+          Valores ilustrativos, sem validade de oferta. Condições reais dependem de instituição autorizada e análise formal.
+        </p>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <a class="footer-brand" href="index.html">vértice<span>.</span></a>
+      <p>Projeto demonstrativo. Não representa instituição financeira, oferta de crédito ou aprovação.</p>
+      <span>© <span id="current-year"></span> Vértice</span>
+    </footer>
+
+    <dialog class="plan-dialog" id="plan-dialog" aria-labelledby="dialog-title">
+      <button class="dialog-close" type="button" aria-label="Fechar detalhes" data-close-dialog>×</button>
+      <div class="dialog-eyebrow">DETALHES DO PLANO</div>
+      <h2 id="dialog-title"></h2>
+      <p class="dialog-description" id="dialog-description"></p>
+      <div class="detail-grid">
+        <div><small>VALOR DE REFERÊNCIA</small><strong id="dialog-value"></strong></div>
+        <div><small>CONTRIBUIÇÃO MENSAL</small><strong id="dialog-monthly"></strong></div>
+        <div><small>PRAZO ESTIMADO</small><strong id="dialog-term"></strong></div>
+        <div><small>TAXAS APLICÁVEIS</small><strong id="dialog-fees"></strong></div>
+      </div>
+      <div class="dialog-conditions"><strong>Condições gerais</strong><p id="dialog-conditions"></p></div>
+      <p class="dialog-disclaimer">Informações meramente ilustrativas. Nenhuma condição constitui oferta ou garantia de crédito.</p>
+      <a class="button button-dark dialog-cta" id="dialog-contract" href="cadastro.html?plano=futuro-tranquilo">Quero contratar <span aria-hidden="true">→</span></a>
+    </dialog>
+  </body>
+</html>
